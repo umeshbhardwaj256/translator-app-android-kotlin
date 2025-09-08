@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:padding="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SplashActivity">
+
+    <ImageView
+        android:id="@+id/gifView"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/translatorunscreen"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/baloo_paaji"
+        android:gravity="center"
+        android:textColor="#FFC107"
+        android:text="Break language barriers instantly—translate with ease!"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="@+id/gifView"
+        app:layout_constraintStart_toStartOf="@+id/gifView"
+        app:layout_constraintTop_toBottomOf="@+id/gifView"></TextView>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/baloo_paaji"
+        android:gravity="center"
+        android:textColor="#00BCD4"
+        android:text="Made by Umesh Bhardwaj"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/textView"
+        app:layout_constraintStart_toStartOf="@+id/textView"></TextView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

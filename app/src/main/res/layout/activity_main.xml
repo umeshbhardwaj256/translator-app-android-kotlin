@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:orientation="vertical"
+        android:padding="50dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/baloo_paaji"
+                android:text="Translator App"
+                android:textColor="#00BCD4"
+                android:textSize="24sp" />
+
+            <ImageView
+                android:id="@+id/cameraImageBtn"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/camera" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/sourceLngTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo_paaji"
+            android:gravity="center"
+            android:text="English"
+            android:textColor="#00BCD4"
+            android:textSize="24sp"
+            android:textStyle="bold"></TextView>
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_area_bg"
+            android:fontFamily="@font/baloo_paaji"
+            android:gravity="top|start"
+            android:minLines="4"
+            android:padding="15dp"
+            android:scrollbars="vertical" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Large"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:visibility="visible"
+            android:layout_gravity="center" />
+
+        <Button
+            android:id="@+id/translateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#FFC107"
+            android:fontFamily="@font/baloo_paaji"
+            android:text="Translate"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="@+id/inputText"
+            app:layout_constraintStart_toStartOf="@+id/inputText"
+            app:layout_constraintTop_toBottomOf="@+id/inputText" />
+
+
+        <TextView
+            android:id="@+id/destLngTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/baloo_paaji"
+            android:gravity="center"
+            android:text="Hindi"
+            android:textColor="#00BCD4"
+            android:textSize="24sp"
+            android:textStyle="bold"></TextView>
+
+
+        <TextView
+            android:id="@+id/outputText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_area_bg"
+            android:fontFamily="@font/baloo_paaji"
+            android:gravity="top|start"
+            android:minLines="6"
+            android:padding="15dp"
+            android:scrollbars="vertical" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/clearLangBtn"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:backgroundTint="#FFC107"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/delete"></ImageButton>
+
+
+            <ImageButton
+                android:id="@+id/exchangeLangBtn"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:backgroundTint="#FFC107"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/vertical"></ImageButton>
+
+
+            <ImageButton
+                android:id="@+id/copyLangBtn"
+                android:layout_width="30dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:backgroundTint="#FFC107"
+                android:padding="15dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/copy"></ImageButton>
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+</ScrollView>
